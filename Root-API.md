@@ -105,3 +105,17 @@ listen({ port: 3000 }, routes)
   .then(addr => console.log(`Server Listening on ${addr}`))
   .catch(console.error)
 ```
+
+## middleware
+
+**type**: `Object`
+
+The middleware object is a series of built in middleware you can take advantage of through octoris. Check out the [middleware APIs here]().
+
+Since each middleware can be different in how and where it is used, you should check each middlewares API from the link above.
+
+## utils
+
+**type**: `Object`
+
+This utils object contains some helpful utilities that you can use within octoris. For more information check out the [utils API here]()
