@@ -32,6 +32,16 @@ param('id')
 param('foobar')
 ```
 
+## all()
+
+The all function acts the same as `fixed` and `param` but it's mission is to be a catch all route. It takes no arguments and is passed to the `route` function the same as the other two.
+
+### Usage
+
+```js
+all()
+```
+
 ## route(routePath, methods, middleware)
 
 The basic function used to create a route
