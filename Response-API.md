@@ -26,7 +26,7 @@ NOTFOUND('Couldn\'t find that one Jim!')
 ERR('Oh crap somethings borked')
 ```
 
-## json(code data)
+## json(code, data)
 
 The json response function allows you to send JSON data back to your requester
 
