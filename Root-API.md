@@ -29,7 +29,7 @@ const home = router.route([router.fixed('/')], [])
 
 **type**: `Object`
 
-The response is an object containing different kinds of responses you can use to send back data to your pages, you can look at the [response API here]()
+The response is an object containing different kinds of responses you can use to send back data to your pages, you can look at the [response API here](https://github.com/dhershman1/octoris/wiki/Response-API)
 
 ### Example
 
@@ -118,4 +118,4 @@ Since each middleware can be different in how and where it is used, you should c
 
 **type**: `Object`
 
-This utils object contains some helpful utilities that you can use within octoris. For more information check out the [utils API here]()
+This utils object contains some helpful utilities that you can use within octoris. For more information check out the [utils API here](https://github.com/dhershman1/octoris/wiki/Utils)
