@@ -1,5 +1,9 @@
 The router API is the foundation level tools needed to build and handle routing throughout your application.
 
+```js
+const { router } = require('octoris')
+```
+
 ## fixed(uri)
 
 A function that setups a static route value should be used with the [route](#routeroutepath-methods-middleware) function
