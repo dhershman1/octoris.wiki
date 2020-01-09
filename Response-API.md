@@ -45,3 +45,24 @@ const OK = json(200)
 
 OK({ data: 'ok' })
 ```
+
+## redirect(url, data)
+
+Handles redirect requests for you
+
+### Arguments
+
+- url: `String` - The url we want to redirect too
+- data: `Any` - Information/data to provide to the requester
+
+### Usage
+
+```js
+// Basic usage
+redirect('google.com', 'Testing 123')
+
+const goToGoogle = redirect('google.com')
+
+goToGoogle('Testing 123')
+```
+
