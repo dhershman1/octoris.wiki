@@ -15,7 +15,7 @@ When you require octoris it returns back an object you can use, this object look
 
 **type**: `Object`
 
-The router contains all the tools needed to build out your routing for the server, you can get more in depth review of the [router API here]()
+The router contains all the tools needed to build out your routing for the server, you can get more in depth review of the [router API here](https://github.com/dhershman1/octoris/wiki/Router-API)
 
 ### Example
 
