@@ -1,5 +1,9 @@
 The reponse API is used to create responses back to the requester from the application
 
+```js
+const { response } = require('octoris')
+```
+
 ## send(code, data)
 
 **Curried**: Yes
