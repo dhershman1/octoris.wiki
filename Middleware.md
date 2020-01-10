@@ -8,16 +8,9 @@ Octoris supports middleware at 3 stages:
 
 > All middleware arrays fire from **left** to **right**
 
-To access built in middleware simply require the middleware property from octoris
-```js
-const { middleware } = require('octoris')
-```
+## Available Middleware
 
-## Built In Middleware
-
-Current built in middleware:
-
-- `serveStatic`: A static file serving middleware meant to be setup at the `global` stage
+- [@octoris/static](https://www.npmjs.com/package/@octoris/static) - A static file server middleware
 
 ## Global Stage
 
