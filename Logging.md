@@ -22,4 +22,16 @@ composeRoutes({ logger: {
 })
 ```
 
-This logger is strictly for octoris state, and error handling. When it comes to your routing and other tools, you can either use the logger attached to the context object, or use your own in it's place whether it's middleware or just a logger function.
+## Logging From Context
+
+The logger is available to you if you wish to use it from within the context
+
+```js
+function routeHandler (ctx) {
+  ctx.logger.info('Handling route!')
+
+  return send(200, 'route handled')
+}
+```
+
+Keep in mind that if you do have a file being saved for logging, these logs will also be saved to that file
