@@ -28,10 +28,12 @@ The logger is available to you if you wish to use it from within the context
 
 ```js
 function routeHandler (ctx) {
-  ctx.logger('info', 'Handling route!')
+  ctx.logger.info('Handling route!')
 
   return send(200, 'route handled')
 }
 ```
 
 Keep in mind that if you do have a file being saved for logging, these logs will also be saved to that file
+
+> **Warning**: Trying to use the logger without passing an option to enable it will result in an error for the function not being defined.
