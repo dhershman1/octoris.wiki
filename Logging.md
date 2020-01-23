@@ -28,7 +28,7 @@ The logger is available to you if you wish to use it from within the context
 
 ```js
 function routeHandler (ctx) {
-  ctx.logger.info('Handling route!')
+  ctx.logger('info', 'Handling route!')
 
   return send(200, 'route handled')
 }
